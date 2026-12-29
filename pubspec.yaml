@@ -1,0 +1,31 @@
+name: loom_note
+description: LoomNote - Story-craft notebook in Flutter with Hive, RTL/LTR formatting, and ruled canvas.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.13.4 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/loomnote_icon.png"
+  adaptive_icon_background: "#0B141A"
+  adaptive_icon_foreground: "assets/icon/loomnote_foreground.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/
